@@ -1,0 +1,39 @@
+.calendar {
+    width: 100%;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.calendar-grid {
+    display: flex;
+    flex-direction: column;
+}
+
+.weekdays-header,
+.days-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    /* 一行7列 */
+    text-align: center;
+}
+
+/* 星期行 */
+.weekday {
+    font-weight: bold;
+    padding: 8px 0;
+}
+
+
+/* 月份标签 */
+.month-label {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    font-size: 12px;
+    color: #555;
+}
